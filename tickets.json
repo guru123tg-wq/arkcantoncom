@@ -1,0 +1,56 @@
+{
+    "ACE\/DAA\/TCIDC7637A": {
+        "id": "ACE\/DAA\/TCIDC7637A",
+        "created_at": 1775716546,
+        "created_str": "09-Apr-2026  08:35 IST",
+        "segment": "DAAS",
+        "name": "GURUNATHAN T",
+        "phone": "+91916383712019",
+        "email": "guru123tg@gmail.com",
+        "address": "Trichy",
+        "brand": "Asus",
+        "model": "SWQS",
+        "serial": "6383712019",
+        "description": "Test",
+        "remarks": "",
+        "current_step": 1,
+        "steps": [
+            {
+                "step": 1,
+                "title": "Ticket Received",
+                "description": "Your service request has been registered and is being reviewed by our team.",
+                "status": "done",
+                "timestamp": 1775716546,
+                "timestamp_str": "09-Apr-2026  08:35 IST",
+                "engineer": ""
+            },
+            {
+                "step": 2,
+                "title": "Engineer Assigned",
+                "description": "A certified engineer will be assigned based on your service segment and location.",
+                "status": "done",
+                "timestamp": null,
+                "timestamp_str": "",
+                "engineer": ""
+            },
+            {
+                "step": 3,
+                "title": "Work In Progress",
+                "description": "The assigned engineer is actively working on resolving your issue.",
+                "status": "pending",
+                "timestamp": null,
+                "timestamp_str": "",
+                "engineer": ""
+            },
+            {
+                "step": 4,
+                "title": "Issue Resolved",
+                "description": "Your issue has been resolved. A closure report will be sent to your email.",
+                "status": "pending",
+                "timestamp": null,
+                "timestamp_str": "",
+                "engineer": ""
+            }
+        ]
+    }
+}

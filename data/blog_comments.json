@@ -1,0 +1,24 @@
+[
+    {
+        "id": "q_69dcc11355bfe",
+        "name": "guru",
+        "email": "guru123tg@gmail.com",
+        "topic": "Managed Print Service",
+        "body": "ok",
+        "date": "13 Apr 2026, 12:10",
+        "ts": 1776075027,
+        "approved": true,
+        "replies": []
+    },
+    {
+        "id": "q_69df6973cfe25",
+        "name": "guru",
+        "email": "guru123tg@gmail.com",
+        "topic": "Server &amp; Storage",
+        "body": "Good",
+        "date": "15 Apr 2026, 12:33",
+        "ts": 1776249203,
+        "approved": true,
+        "replies": []
+    }
+]
